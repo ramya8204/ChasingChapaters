@@ -1,0 +1,145 @@
+/* .hero-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.hero-title .highlight {
+  color: #d68b00;
+}
+
+.hero-subtext {
+  font-size: 1.1rem;
+  color: #555;
+}
+
+.hero-image {
+  max-height: 400px;
+  object-fit: cover;
+}
+
+.btn-primary {
+  background-color: #d68b00;
+  border-color: #d68b00;
+}
+
+.btn-primary:hover {
+  background-color: #b57400;
+  border-color: #b57400;
+} */
+/* .hero-slide {
+  background: #fdf8f5; 
+  min-height: 500px;
+  display: flex;
+  align-items: center;
+}
+
+.hero-title {
+  font-size: 2.5rem;
+  color: #222;
+}
+
+.hero-text {
+  font-size: 1.1rem;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.hero-img {
+  max-height: 400px;
+  object-fit: contain;
+}
+*/
+/* .carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-color: rgba(0, 0, 0, 0.3);
+  border-radius: 50%;
+}  */
+
+
+/* General Carousel Styling */
+.carousel-item {
+  position: relative;
+  height: 100vh;
+  background-color: #f8f9fa;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Hero Section Styling */
+/* .hero-slide {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.8); 
+} */
+ .hero-slide {
+  background: #f9f8ee; 
+  min-height: 500px;
+  display: flex;
+  align-items: center;
+}
+
+/* Text Styling */
+.hero-title {
+  font-family: 'Georgia', serif;
+  font-size: 3rem;
+  font-weight: bold;
+  color: #333;
+  text-align: center;
+  line-height: 1.2;
+  margin: 0;
+}
+
+.hero-text {
+  font-family: 'Arial', sans-serif;
+  font-size: 1.25rem;
+  color: #555;
+  text-align: center;
+  margin-top: 20px;
+}
+
+/* Button Styling */
+.btn {
+  font-size: 1rem;
+  padding: 10px 20px;
+  margin: 5px;
+}
+
+/* .btn-primary {
+  background-color: #007bff;
+  color: white;
+  border: none;
+} */
+.btn-primary {
+  background-color: #d68b00;
+  border-color: #d68b00;
+}
+
+.btn-primary:hover {
+  background-color: #b57400;
+  border-color: #b57400;
+}
+.btn-outline-secondary {
+  border: 2px solid #6c757d;
+  color: #6c757d;
+  background-color: transparent;
+}
+
+/* Image Styling */
+.hero-img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-color: rgba(0, 0, 0, 0.3);
+  border-radius: 50%;
+} 
